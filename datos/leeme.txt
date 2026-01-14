@@ -1,0 +1,2 @@
+Esta carpeta contiene archivos de datos de prueba para los scripts de Python.
+El archivo 'alumnos.csv' es utilizado en los ejercicios de manejo de archivos y cadenas.
